@@ -1,0 +1,47 @@
+Questions = {
+    en = {
+        { q = 'What is the speed limit in a residential area?', a = { '50 km/h', '80 km/h', '30 km/h' } },
+        { q = 'What is the speed limit in town?', a = { '80 km/h', '50 km/h', '120 km/h' } },
+        { q = 'What is the speed limit on the freeway?', a = { '120 km/h', '100 km/h', '150 km/h' } },
+        { q = 'What do you do at a stop sign?', a = { 'Stop completely and give way', 'Slow down and go', 'Honk and drive on' } },
+        { q = 'The traffic light turns yellow. What do you do?', a = { 'Stop if you can do it safely', 'Speed up', 'Stop in the middle of the junction' } },
+        { q = 'An emergency vehicle with sirens is behind you. What do you do?', a = { 'Move to the side and let it pass', 'Speed up in front of it', 'Brake hard where you are' } },
+        { q = 'A pedestrian is waiting at a crossing. What do you do?', a = { 'Stop and let them cross', 'Honk at them', 'Drive past quickly' } },
+        { q = 'When do you have to wear a seatbelt?', a = { 'Always while driving', 'Only on the freeway', 'Only at night' } },
+        { q = 'What must a motorcyclist wear?', a = { 'A helmet', 'Sunglasses', 'Nothing special' } },
+        { q = 'When must you turn your lights on?', a = { 'At night and in bad visibility', 'Only on the freeway', 'Never in town' } },
+        { q = 'Can you drive after drinking alcohol?', a = { 'No', 'Yes, after one beer', 'Yes, at night' } },
+        { q = 'Can you use your phone while driving?', a = { 'Only hands-free', 'Yes, any time', 'Only at red lights to text' } },
+        { q = 'Which side of the road do you drive on?', a = { 'Right', 'Left', 'Middle' } },
+        { q = 'From which side do you overtake?', a = { 'Left', 'Right', 'Either side' } },
+        { q = 'A police officer signals you to stop. What do you do?', a = { 'Pull over safely and stop', 'Ignore them', 'Drive faster' } },
+        { q = 'What does a solid white line between lanes mean?', a = { 'Do not cross it', 'Overtaking is allowed', 'Parking zone' } },
+        { q = 'You see a school bus with lights flashing. What do you do?', a = { 'Slow down and watch for children', 'Overtake it quickly', 'Honk at it' } },
+        { q = 'When you hit a parked car, what do you do?', a = { 'Stop and leave your details or call the police', 'Drive away', 'Wait for the owner for a minute and leave' } },
+        { q = 'What is a safe gap to the car in front?', a = { 'At least two seconds', 'One car length at any speed', 'As close as possible' } },
+        { q = 'On a freeway, which lane is for normal driving?', a = { 'The right lane', 'The left lane', 'The hard shoulder' } }
+    },
+
+    cz = {
+        { q = 'Jaký je limit v obytné zóně?', a = { '50 km/h', '80 km/h', '30 km/h' } },
+        { q = 'Jaký je limit ve městě?', a = { '80 km/h', '50 km/h', '120 km/h' } },
+        { q = 'Jaký je limit na dálnici?', a = { '120 km/h', '100 km/h', '150 km/h' } },
+        { q = 'Co uděláš na značce STOP?', a = { 'Úplně zastavím a dám přednost', 'Zpomalím a jedu', 'Zatroubím a jedu dál' } },
+        { q = 'Na semaforu naskočí oranžová. Co uděláš?', a = { 'Zastavím, pokud to jde bezpečně', 'Přidám plyn', 'Zastavím uprostřed křižovatky' } },
+        { q = 'Za tebou jede sanitka se sirénou. Co uděláš?', a = { 'Uhnu ke straně a pustím ji', 'Zrychlím před ní', 'Prudce zabrzdím na místě' } },
+        { q = 'U přechodu čeká chodec. Co uděláš?', a = { 'Zastavím a pustím ho', 'Zatroubím na něj', 'Rychle projedu' } },
+        { q = 'Kdy musíš mít zapnutý pás?', a = { 'Vždy za jízdy', 'Jen na dálnici', 'Jen v noci' } },
+        { q = 'Co musí mít motorkář na hlavě?', a = { 'Helmu', 'Sluneční brýle', 'Nic' } },
+        { q = 'Kdy musíš mít zapnutá světla?', a = { 'V noci a za snížené viditelnosti', 'Jen na dálnici', 'Ve městě nikdy' } },
+        { q = 'Můžeš řídit po alkoholu?', a = { 'Ne', 'Ano, po jednom pivu', 'Ano, v noci' } },
+        { q = 'Můžeš za jízdy používat telefon?', a = { 'Jen přes handsfree', 'Ano, kdykoli', 'Jen psát na červenou' } },
+        { q = 'Po které straně silnice jezdíš?', a = { 'Po pravé', 'Po levé', 'Uprostřed' } },
+        { q = 'Z které strany předjíždíš?', a = { 'Zleva', 'Zprava', 'Z obou' } },
+        { q = 'Policista ti dává znamení k zastavení. Co uděláš?', a = { 'Bezpečně zastavím u kraje', 'Ignoruju ho', 'Zrychlím' } },
+        { q = 'Co znamená plná bílá čára mezi pruhy?', a = { 'Nesmím ji přejet', 'Smím předjíždět', 'Parkovací zóna' } },
+        { q = 'Vidíš školní autobus s blikajícími světly. Co uděláš?', a = { 'Zpomalím a dávám pozor na děti', 'Rychle ho předjedu', 'Zatroubím na něj' } },
+        { q = 'Narazíš do zaparkovaného auta. Co uděláš?', a = { 'Zastavím a nechám kontakt nebo zavolám policii', 'Ujedu', 'Chvíli počkám a odjedu' } },
+        { q = 'Jaký je bezpečný odstup od auta před tebou?', a = { 'Aspoň dvě sekundy', 'Jedna délka auta při jakékoli rychlosti', 'Co nejblíž' } },
+        { q = 'Který pruh je na dálnici pro běžnou jízdu?', a = { 'Pravý', 'Levý', 'Odstavný' } }
+    }
+}
